@@ -1,8 +1,10 @@
 CsvData data;
 
 void setup() {
-  data = new CsvData("Emotions.csv");
-}
+  size(1200, 900);
+  background(35, 31, 71);
 
-void draw() {
+  data = new CsvData("Emotions.csv");
+  data.Drawing();
+
 }
